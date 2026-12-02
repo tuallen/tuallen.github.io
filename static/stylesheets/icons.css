@@ -261,3 +261,11 @@
     mask-position: center;
     mask-size: contain;
 }
+/* GOFish logo as an inline, emoji-sized mark (full colour, so an image rather than a mask). */
+.ai-gofish {
+    display: inline-block;
+    width: 1.2em;
+    height: 1.2em;
+    vertical-align: -0.28em;
+    background: url("/static/images/gofish-logo.svg") center / contain no-repeat;
+}
