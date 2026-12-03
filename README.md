@@ -221,6 +221,7 @@ The server script uses Python's built-in HTTP server bound to `127.0.0.1` for lo
 
 Want to see these features live? Check out:
 
+- **[Physical AI Research](https://tuallen.github.io/physical-ai/)** — Autonomous Delivery Robot research highlights and BibTeX modal
 - **[3D/4D Research Portfolio](https://tuallen.github.io/3d/)** — Zoom containers, video demonstrations, BibTeX modal, and PDF viewer
 - **[Biometric Recognition Research](https://tuallen.github.io/biometrics/)** — Custom icon system, BibTeX modal, and PDF viewer
 - **[Main Homepage](https://tuallen.github.io/)** — GitHub star counts, Semantic Scholar citations, slideshows, BibTeX modal, and PDF viewer

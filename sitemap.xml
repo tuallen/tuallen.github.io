@@ -9,6 +9,12 @@
     <image:image><image:loc>https://tuallen.github.io/static/images/Headshot_Square_Background.jpg</image:loc></image:image>
   </url>
   <url>
+    <loc>https://tuallen.github.io/physical-ai/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://tuallen.github.io/3d/</loc>
     <lastmod>2026-10-30</lastmod>
     <changefreq>weekly</changefreq>
