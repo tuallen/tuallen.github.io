@@ -52,7 +52,7 @@
     height: 1em;
     background: currentColor;
 
-    --icon: url("/static/icons/tu.svg?v=2026-12-03-1");
+    --icon: url("/static/icons/tu.svg?v=2026-12-03-2");
 
     -webkit-mask-image: var(--icon);
     -webkit-mask-repeat: no-repeat;
@@ -207,7 +207,7 @@
     aspect-ratio: 1835 / 819;
     background: currentColor;
 
-    --icon: url("/static/icons/allentu.svg?v=2026-12-03-1");
+    --icon: url("/static/icons/allentu.svg?v=2026-12-03-2");
 
     -webkit-mask-image: var(--icon);
     -webkit-mask-repeat: no-repeat;
@@ -267,5 +267,19 @@
     width: 1.2em;
     height: 1.2em;
     vertical-align: -0.28em;
-    background: url("/static/images/gofish-logo.svg?v=2026-12-03-1") center / contain no-repeat;
+    background: url("/static/images/gofish-logo.svg?v=2026-12-03-2") center / contain no-repeat;
+}
+
+/* IARPA seal in colour, matching the coloured Amazon mark on the Physical AI page. */
+.ai-iarpa-color {
+    display: inline-block;
+    width: 1em;
+    height: 1em;
+    vertical-align: -0.125em;
+
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 250.1 250.1'%3E%3Cg%3E%3Ccircle fill='%2338B5E4' cx='125.05' cy='125.05' r='125'/%3E%3Ccircle fill='%23003045' cx='125.02' cy='125.02' r='118.84'/%3E%3Cpath fill='%2338B5E4' d='M168.95,59.02v73.27c0,1.15-0.93,2.08-2.08,2.08h-55.69c-1.15,0-2.08-0.93-2.08-2.08v-14.55c0-1.15,0.93-2.08,2.08-2.08h39v-39.9h-39c-1.15,0-2.08-0.93-2.08-2.08V59.02c0-1.15,0.93-2.08,2.08-2.08h55.69C168.02,56.94,168.95,57.87,168.95,59.02z M97.77,85.12h-14.7c-1.09,0-1.97,0.88-1.97,1.97v104.03c0,1.09,0.88,1.97,1.97,1.97h14.7c1.09,0,1.97-0.88,1.97-1.97V87.09C99.74,86,98.86,85.12,97.77,85.12z M166.97,143.6h-14.7c-1.09,0-1.97,0.88-1.97,1.97v45.57c0,1.09,0.88,1.97,1.97,1.97h14.7c1.09,0,1.97-0.88,1.97-1.97v-45.57C168.94,144.48,168.06,143.6,166.97,143.6z'/%3E%3Cpath fill='%23FBB450' d='M97.69,56.93H83.2c-1.15,0-2.08,0.93-2.08,2.08v14.67c0,1.15,0.93,2.08,2.08,2.08h14.49c1.15,0,2.08-0.93,2.08-2.08V59.01C99.77,57.86,98.84,56.93,97.69,56.93z'/%3E%3C/g%3E%3C/svg%3E");
+
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
 }
