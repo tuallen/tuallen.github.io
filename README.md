@@ -343,6 +343,8 @@ In addition to this personal site, I have also built or helped assemble several 
 - [transfira.github.io](https://transfira.github.io/) ([Source Code](https://github.com/transfira/transfira.github.io))
 - [splatsure.github.io](https://splatsure.github.io/) ([Source Code](https://github.com/splatsure/splatsure.github.io))
 - [jianyuwang0511.github.io/tameldl](https://jianyuwang0511.github.io/tameldl) ([Source Code](https://github.com/jianyuwang0511/tameldl))
+- [dreamtourls.github.io](https://dreamtourls.github.io/) ([Source Code](https://github.com/dreamtourls/dreamtourls.github.io))
+- [recallworld.github.io](https://recallworld.github.io/) ([Source Code](https://github.com/recallworld/recallworld.github.io))
 
 This template has also been used for other academic websites, some of which I helped their authors set up, including:
 
