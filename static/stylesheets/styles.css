@@ -514,7 +514,9 @@ footer {
   width: 300px;
   float: left;
   position: fixed;
-  margin-top: 540px;
+  /* Sits just below the last nav item: 540px for five items, plus 35px (one nav row)
+     for the sixth, Physical AI Research. */
+  margin-top: 575px;
   padding-top: 30px;
   -webkit-font-smoothing: subpixel-antialiased;
 }
