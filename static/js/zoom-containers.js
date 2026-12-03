@@ -14,6 +14,8 @@ const videoObserver = new IntersectionObserver((entries) => {
         const video = entry.target.querySelector('.video-thumbnail');
         if (!video) return;
         if (entry.isIntersecting) {
+            // A clip the visitor paused by clicking stays paused when it scrolls back in.
+            if (video.dataset.userPaused === 'true') return;
             // Autoplay may be blocked before user interaction; that's fine.
             video.play().catch(() => { });
         } else {
