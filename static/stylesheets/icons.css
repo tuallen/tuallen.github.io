@@ -52,7 +52,7 @@
     height: 1em;
     background: currentColor;
 
-    --icon: url("/static/icons/tu.svg?v=2026-12-03-6");
+    --icon: url("/static/icons/tu.svg?v=2026-12-03-7");
 
     -webkit-mask-image: var(--icon);
     -webkit-mask-repeat: no-repeat;
@@ -207,7 +207,7 @@
     aspect-ratio: 1835 / 819;
     background: currentColor;
 
-    --icon: url("/static/icons/allentu.svg?v=2026-12-03-6");
+    --icon: url("/static/icons/allentu.svg?v=2026-12-03-7");
 
     -webkit-mask-image: var(--icon);
     -webkit-mask-repeat: no-repeat;
@@ -267,7 +267,7 @@
     width: 1.2em;
     height: 1.2em;
     vertical-align: -0.28em;
-    background: url("/static/images/gofish-logo.svg?v=2026-12-03-6") center / contain no-repeat;
+    background: url("/static/images/gofish-logo.svg?v=2026-12-03-7") center / contain no-repeat;
 }
 
 /* IARPA seal in colour, matching the coloured Amazon mark on the Physical AI page. */
@@ -300,6 +300,7 @@
     mask-repeat: no-repeat;
     mask-position: center;
     mask-size: contain;
-    /* Bottom of the robot sits on the text baseline (measured against the H). */
-    vertical-align: -0.06em;
+    /* No offset: the robot's bottom edge sits exactly on the bottom of the capitals
+       (measured against the H in the button). */
+    vertical-align: 0;
 }
