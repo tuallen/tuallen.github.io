@@ -2103,3 +2103,46 @@ screen and (max-width: 768px) {
     color: var(--accent-primary);
   }
 }
+
+
+/* Three-way comparison slider (static/js/tri-compare.js), GOFish layout: the first
+   render top-left, the second bottom-left, the third on the right. */
+.tri-stage {
+    --split-x: 50%;
+    --split-y: 50%;
+    position: relative;
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
+    border-radius: 12px;
+    background: #111;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, .2);
+    cursor: crosshair;
+    touch-action: pan-y;
+}
+.tri-stage .tri-source { position: absolute; width: 1px; height: 1px; opacity: 0; pointer-events: none; }
+.tri-stage .tri-canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.tri-label { position: absolute; z-index: 2; pointer-events: none; font: 600 clamp(14px, 2vw, 20px) / 1.15 Inter, sans-serif; }
+.tri-label-tl { left: 10px; top: 10px; }
+.tri-label-bl { left: 10px; bottom: 10px; }
+.tri-label-tr { right: 10px; top: 10px; }
+.tri-pill { display: block; padding: .3em .6em; border-radius: 6px; background: rgba(0, 0, 0, .6); color: #fff; white-space: nowrap; }
+.tri-line { position: absolute; z-index: 3; background: #fff; pointer-events: none; box-shadow: 0 0 3px rgba(0, 0, 0, .6); }
+.tri-line-x { left: var(--split-x); top: 0; bottom: 0; width: 2px; transform: translateX(-50%); }
+.tri-line-y { top: var(--split-y); left: 0; width: var(--split-x); height: 2px; transform: translateY(-50%); }
+.tri-stage .tri-handle {
+    position: absolute; left: var(--split-x); top: var(--split-y); transform: translate(-50%, -50%); z-index: 4;
+    display: grid; place-items: center; width: 40px; height: 40px; padding: 0;
+    border: 2px solid #fff; border-radius: 50%; background: rgba(255, 255, 255, .95); color: #32323c;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, .45); cursor: move; touch-action: none;
+}
+.tri-stage .tri-handle svg { width: 26px; height: 26px; }
+.tri-stage .tri-handle:focus-visible { outline: 3px solid #e66983; outline-offset: 4px; }
+@media (max-width: 600px) {
+    .tri-label-tl, .tri-label-tr { top: 6px; }
+    .tri-label-bl { bottom: 6px; }
+    .tri-label-tl, .tri-label-bl { left: 6px; }
+    .tri-label-tr { right: 6px; }
+    .tri-label { font-size: clamp(12px, 3.4vw, 15px); }
+    .tri-pill { padding: .2em .45em; }
+    .tri-stage .tri-handle { width: 34px; height: 34px; }
+}
