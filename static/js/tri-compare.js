@@ -30,7 +30,46 @@
       [[0, 0, 0, px, py], [1, 0, py, px, ch - py], [2, px, 0, cw - px, ch]].forEach(([k, dx, dy, dw, dh]) => {
         if (dw <= 0 || dh <= 0) return;
         context.drawImage(src, k * pw + pw * dx / cw, ph * dy / ch, pw * dw / cw, ph * dh / ch, dx, dy, dw, dh);
+      });      drawCrossHandle(px, py, cw, ch);
+    }
+    // The GOFish teaser's handle (teaser-comparison.js drawCrossHandle): a hollow ring
+    // with four filled arrows; the dividers stop at the ring, the horizontal one only
+    // spans the left side. Sizes are CSS pixels, scaled to the canvas.
+    function drawCrossHandle(splitX, splitY, width, height) {
+      const k = canvas.width / Math.max(1, canvas.getBoundingClientRect().width);
+      const r = 21 * k, arrow = 5 * k, offset = 5 * k;
+      context.save();
+      context.shadowColor = "rgba(12, 12, 12, 0.8)";
+      context.shadowBlur = 10 * k;
+      context.strokeStyle = "#ffffff";
+      context.fillStyle = "#ffffff";
+      context.lineWidth = 2 * k;
+      context.beginPath();
+      context.moveTo(splitX, 0);
+      context.lineTo(splitX, Math.max(0, splitY - r));
+      context.moveTo(splitX, Math.min(height, splitY + r));
+      context.lineTo(splitX, height);
+      context.moveTo(0, splitY);
+      context.lineTo(Math.max(0, splitX - r), splitY);
+      context.stroke();
+      context.beginPath();
+      context.arc(splitX, splitY, r, 0, Math.PI * 2);
+      context.stroke();
+      [[-1, 0], [1, 0], [0, -1], [0, 1]].forEach(([dx, dy]) => {
+        context.beginPath();
+        if (dx) {
+          context.moveTo(splitX + dx * (offset + arrow), splitY);
+          context.lineTo(splitX + dx * offset, splitY - arrow);
+          context.lineTo(splitX + dx * offset, splitY + arrow);
+        } else {
+          context.moveTo(splitX, splitY + dy * (offset + arrow));
+          context.lineTo(splitX - arrow, splitY + dy * offset);
+          context.lineTo(splitX + arrow, splitY + dy * offset);
+        }
+        context.closePath();
+        context.fill();
       });
+      context.restore();
     }
     function loop() {
       draw();

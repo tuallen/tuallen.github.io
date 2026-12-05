@@ -2146,3 +2146,11 @@ screen and (max-width: 768px) {
     .tri-pill { padding: .2em .45em; }
     .tri-stage .tri-handle { width: 34px; height: 34px; }
 }
+
+/* The canvas draws the GOFish-style dividers and ring handle (tri-compare.js), so
+   the DOM lines are hidden and the button is only an invisible drag/keyboard target
+   over the ring, keeping its focus outline. */
+.tri-stage .tri-line { display: none; }
+.tri-stage .tri-handle { width: 46px; height: 46px; border: 0; background: transparent; box-shadow: none; }
+.tri-stage .tri-handle svg { display: none; }
+@media (max-width: 600px) { .tri-stage .tri-handle { width: 46px; height: 46px; } }
