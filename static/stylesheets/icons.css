@@ -52,7 +52,7 @@
     height: 1em;
     background: currentColor;
 
-    --icon: url("/static/icons/tu.svg?v=2026-12-05-3");
+    --icon: url("/static/icons/tu.svg?v=2026-12-05-5");
 
     -webkit-mask-image: var(--icon);
     -webkit-mask-repeat: no-repeat;
@@ -207,7 +207,7 @@
     aspect-ratio: 1835 / 819;
     background: currentColor;
 
-    --icon: url("/static/icons/allentu.svg?v=2026-12-05-3");
+    --icon: url("/static/icons/allentu.svg?v=2026-12-05-5");
 
     -webkit-mask-image: var(--icon);
     -webkit-mask-repeat: no-repeat;
@@ -267,7 +267,7 @@
     width: 1.2em;
     height: 1.2em;
     vertical-align: -0.28em;
-    background: url("/static/images/gofish-logo.svg?v=2026-12-05-3") center / contain no-repeat;
+    background: url("/static/images/gofish-logo.svg?v=2026-12-05-5") center / contain no-repeat;
 }
 
 /* IARPA seal in colour, matching the coloured Amazon mark on the Physical AI page. */
@@ -327,7 +327,20 @@
 /* In the header icon grid the mark is scaled so its drawn height matches the
    neighbouring icons (it is a narrow glyph with open space around the "g"). */
 .icon-grid .ai-google-scholar {
-    width: 0.9em;
-    height: 1.2em;
-    transform: translateY(-0.1em);
+    width: 0.87em;
+    height: 1.16em;
+    transform: translateY(-0.09em);
+}
+
+/* The Xiaohongshu square fills its whole box, so it is drawn a little smaller to
+   match the LinkedIn square beside it. */
+.icon-grid .fa-xhs {
+    width: 0.875em;
+    height: 0.875em;
+    transform: translateY(0.0625em);
+}
+
+/* Bilibili's glyph sits slightly high in its box; centre it with its row. */
+.icon-grid .fa-bilibili {
+    transform: translateY(0.04em);
 }
