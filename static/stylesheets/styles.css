@@ -521,6 +521,12 @@ footer {
   -webkit-font-smoothing: subpixel-antialiased;
 }
 
+/* The QR code is for showing the site from a phone; on desktop the spotlight
+   toggle takes its place (spotlight.js hides that one on phones and touch screens). */
+@media (hover: hover) and (min-width: 769px) {
+  .footer-qr, .footer-qr-sep { display: none; }
+}
+
 footer a:not(#theme-toggle) i {
   transition: color 0.3s ease, filter 0.3s ease, transform 0.3s ease;
 }
