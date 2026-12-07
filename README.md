@@ -86,6 +86,8 @@ A layer of lightweight, tasteful micro-interactions — all pure CSS, all theme-
 
 - **Dark mode toggle** (`theme-switcher.js`)  
   Manual theme switcher with localStorage persistence, smooth transitions, and zero FOUC (flash of unstyled content)
+- **Spotlight mode** (`spotlight.js`)  
+  A flashlight in the footer (or the <kbd>F</kbd> key) turns any page into a slideshow for presenting: everything dims except the section under the pointer, while the sidebar stays lit. A heading and the blocks after it light together, and each table row (highlight card, experience entry) is its own slide. Dimmed sections stop moving — their videos pause (and stay paused even if a page script calls `play()`) and carousels hold as if hovered — and only what spotlight paused resumes when the section lights again. The click handler is delegated, so it works with the footer that `components.js` injects after load; the file is deferred, carries its own styles, does no work until first toggled, and skips the fades under `prefers-reduced-motion`.
 - **Component-based architecture** (`components.js`)  
   Reusable header and footer components with dynamic navigation highlighting, automatic copyright year, sessionStorage caching for flash-free navigation, and entrance animations on first visit/refresh.
 
@@ -126,6 +128,7 @@ Monochrome icons are implemented using `mask-image` so they inherit text color, 
 
 - **Modern typography** — [Inter](https://rsms.me/inter/) as the primary typeface (with a system-font fallback stack), font antialiasing, and refined heading weight/letter-spacing for a cleaner, more contemporary feel. Body text is 16px/1.65 in a near-black `#2f2f2f` (12.6:1 contrast); prose runs the full column width so every block — paragraphs, lists, tables, media — shares the same right edge, trading a shorter measure for that alignment
 - **Dark mode** — Toggle between light and dark themes with moon/sun icon in footer; preference persists across sessions
+- **Spotlight** — Flashlight icon in the footer (beside the theme toggle) dims everything but the section under the pointer, for presenting the site like slides
 - **Large-screen auto-zoom** — The layout keeps its fixed width, but on wide monitors the content (`.wrapper`) progressively scales up via CSS `zoom` (1.1× at 1500px through 1.6× at 2800px) to fill a modern amount of the screen. Fonts, sidebar, media, and spacing all scale together, so the layout and line breaks stay identical — things just get bigger. `zoom` is applied to the content wrapper (not `body`) so full-screen modals stay sized to the real viewport and never require scrolling.
 - **Responsive layout** — Mobile-optimized design with proper viewport handling, video container alignment, and centered navigation
 - **Icon grid navigation** — Compact header linking to CV, profiles, and social platforms
@@ -179,6 +182,7 @@ path, which GitHub Pages cannot set per-file. Left crawlable on purpose.
 │   ├── js/
 │   │   ├── components.js   # Component loader with entrance animations
 │   │   ├── theme-switcher.js # Dark mode toggle with rise/set animation
+│   │   ├── spotlight.js    # presenting mode: dim all but the section under the pointer
 │   │   ├── slideshow.js    # Swipable image and end-driven video carousels
 │   │   ├── pdf-modal.js    # Full-screen PDF viewer modal (auto-zooms posters; native passthrough on mobile)
 │   │   ├── image-modal.js  # Image viewer modal (intercepts all image links; auto-loads .webp if available, downloads original)
