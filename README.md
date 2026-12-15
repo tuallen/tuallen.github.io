@@ -141,8 +141,8 @@ Monochrome icons are implemented using `mask-image` so they inherit text color, 
 
 ### Performance & SEO
 
-- **No third-party origin on the critical path** — every render-blocking stylesheet and font is served from this origin, so first paint never waits on a DNS lookup and TLS handshake elsewhere. `cdnjs` is still preconnected because PDF.js loads from there on demand.
-- **Preconnect hints** — DNS prefetching for the APIs and CDN that are fetched after load
+- **No third-party origin on the critical path** — every render-blocking stylesheet and font is served from this origin, so first paint never waits on a DNS lookup and TLS handshake elsewhere. PDF.js 3.11.174 (Apache 2.0) is vendored unmodified in `static/vendor/pdfjs/` with its licence (byte-identical to the cdnjs files it replaces: `pdf.min.js`, `pdf.worker.min.js`, `pdf_viewer.min.js`, `pdf_viewer.min.css` and the one image that stylesheet loads), so the PDF viewer makes no CDN requests either.
+- **Preconnect hints** — DNS prefetching for the APIs that are fetched after load
 - **Deferred JavaScript** — every script is `defer`red except `components.js`, which must run during parse so the cached header lands in the first paint
 - **Semantic HTML5** — one `<h1>` per page with sections as `<h2>` (the accent-bar styling lives on `.section-heading`, so heading level follows the document outline rather than the design), a `main` landmark on each page's content `<section>`, and an accessible name on every link, button and control
 - **Keyboard access** — a skip link as the first tab stop, since the header contributes 16 tab stops before the content begins, and a `:focus-visible` ring on the slideshows, which are `tabindex="0"` and arrow-key navigable but set `outline: none`

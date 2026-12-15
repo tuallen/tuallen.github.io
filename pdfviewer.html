@@ -7,9 +7,8 @@
     <title>PDF Viewer</title>
     <!-- Viewer shell: it only has content when given a ?file= param, so keep it out of the index -->
     <meta name="robots" content="noindex,follow">
-    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
     <link rel="stylesheet" href="/static/stylesheets/pdf-viewer.css?v=2026-12-06-3">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf_viewer.min.css">
+    <link rel="stylesheet" href="/static/vendor/pdfjs/pdf_viewer.min.css?v=2026-12-06-3">
 </head>
 
 <body>
@@ -135,11 +134,11 @@
 
     </div>
 
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf_viewer.min.js"></script>
+    <script src="/static/vendor/pdfjs/pdf.min.js?v=2026-12-06-3"></script>
+    <script src="/static/vendor/pdfjs/pdf_viewer.min.js?v=2026-12-06-3"></script>
     <script>
         pdfjsLib.GlobalWorkerOptions.workerSrc =
-            'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
+            '/static/vendor/pdfjs/pdf.worker.min.js';
 
         const urlParams = new URLSearchParams(window.location.search);
         const file = urlParams.get('file');
