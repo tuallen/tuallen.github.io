@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://tuallen.github.io/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image><image:loc>https://tuallen.github.io/static/images/Headshot_Square_Background.jpg</image:loc></image:image>
@@ -40,7 +40,7 @@
   </url>
   <url>
     <loc>https://tuallen.github.io/files/AllenTu_CV.pdf</loc>
-    <lastmod>2026-07-31</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
