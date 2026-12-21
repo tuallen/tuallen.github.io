@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="UniBRep segmented 3D U mark">
+  <defs>
+    <path id="u-shape" d="M13 10H25V34C25 41.5 27.5 45 32 45C36.5 45 39 41.5 39 34V10H51V34C51 49 43.5 57 32 57C20.5 57 13 49 13 34Z"/>
+  </defs>
+
+  <g>
+    <path d="M51 34C51 49 43.5 57 32 57C20.5 57 13 49 13 34L19 30C19 45 26.5 53 38 53C49.5 53 57 45 57 30Z"
+      fill="#9C86B2" stroke="#152C3A" stroke-width="1.1" stroke-linejoin="round"/>
+
+    <path d="M51 10L57 6V30L51 34Z" fill="#E4956F" stroke="#152C3A" stroke-width="1.1" stroke-linejoin="round"/>
+
+    <path d="M25 34C25 41.5 27.5 45 32 45C36.5 45 39 41.5 39 34L45 30C45 37.5 42.5 41 38 41C33.5 41 31 37.5 31 30Z"
+      fill="#77A66C" stroke="#152C3A" stroke-width="1.1" stroke-linejoin="round"/>
+    <path d="M25 10L31 6V30L25 34Z"
+      fill="#D2645A" stroke="#152C3A" stroke-width="1.1" stroke-linejoin="round"/>
+
+    <path d="M13 10L19 6H31L25 10Z" fill="#D98FB3" stroke="#152C3A" stroke-width="1.1" stroke-linejoin="round"/>
+    <path d="M39 10L45 6H57L51 10Z" fill="#E0BD67" stroke="#152C3A" stroke-width="1.1" stroke-linejoin="round"/>
+
+    <use href="#u-shape" fill="#6FAFCB" stroke="#152C3A" stroke-width="1.5" stroke-linejoin="round"/>
+  </g>
+</svg>
