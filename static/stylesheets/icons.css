@@ -52,7 +52,7 @@
     height: 1em;
     background: currentColor;
 
-    --icon: url("/static/icons/tu.svg?v=2026-12-21");
+    --icon: url("/static/icons/tu.svg?v=2026-12-22");
 
     -webkit-mask-image: var(--icon);
     -webkit-mask-repeat: no-repeat;
@@ -207,7 +207,7 @@
     aspect-ratio: 1835 / 819;
     background: currentColor;
 
-    --icon: url("/static/icons/allentu.svg?v=2026-12-21");
+    --icon: url("/static/icons/allentu.svg?v=2026-12-22");
 
     -webkit-mask-image: var(--icon);
     -webkit-mask-repeat: no-repeat;
@@ -267,7 +267,7 @@
     width: 1.2em;
     height: 1.2em;
     vertical-align: -0.28em;
-    background: url("/static/images/gofish-logo.svg?v=2026-12-21") center / contain no-repeat;
+    background: url("/static/images/gofish-logo.svg?v=2026-12-22") center / contain no-repeat;
 }
 
 /* LeWorldSphere logo, same emoji-sized treatment as the GOFish mark. */
@@ -276,7 +276,7 @@
     width: 1.2em;
     height: 1.2em;
     vertical-align: -0.28em;
-    background: url("/static/images/leworldsphere-logo.svg?v=2026-12-21") center / contain no-repeat;
+    background: url("/static/images/leworldsphere-logo.svg?v=2026-12-22") center / contain no-repeat;
 }
 
 /* LeWorldHyperbola logo (its site's favicon), same treatment as the LeWorldSphere mark. */
@@ -285,7 +285,7 @@
     width: 1.2em;
     height: 1.2em;
     vertical-align: -0.28em;
-    background: url("/static/images/leworldhyperbola-logo.svg?v=2026-12-21") center / contain no-repeat;
+    background: url("/static/images/leworldhyperbola-logo.svg?v=2026-12-22") center / contain no-repeat;
 }
 
 /* UniBRep logo, emoji-sized like the GOFish mark. Its solid shape reads low at the
@@ -295,7 +295,7 @@
     width: 1.2em;
     height: 1.2em;
     vertical-align: -0.2em;
-    background: url("/static/images/unibrep-logo.svg?v=2026-12-21") center / contain no-repeat;
+    background: url("/static/images/unibrep-logo.svg?v=2026-12-22") center / contain no-repeat;
 }
 
 .ai-ridesplat {
@@ -303,7 +303,7 @@
     width: 1.2em;
     height: 1.2em;
     vertical-align: -0.2em;
-    background: url("/static/images/ridesplat-logo.svg?v=2026-12-21") center / contain no-repeat;
+    background: url("/static/images/ridesplat-logo.svg?v=2026-12-22") center / contain no-repeat;
 }
 
 .ai-transfira {
@@ -311,7 +311,7 @@
     width: 1.2em;
     height: 1.2em;
     vertical-align: -0.2em;
-    background: url("/static/images/transfira-logo.svg?v=2026-12-21") center / contain no-repeat;
+    background: url("/static/images/transfira-logo.svg?v=2026-12-22") center / contain no-repeat;
 }
 
 /* IARPA seal in colour, matching the coloured Amazon mark on the Physical AI page. */
